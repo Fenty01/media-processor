@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+
+# Package folder (rebuilt during deployment)
+package/
+
+# Test output
+test_output/
+
+# Zip file
+lambda.zip
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# AWS credentials (never push these!)
+*.json
+!s3-policy.json
+!trust-policy.json
+
+# Environment variables
+.env
